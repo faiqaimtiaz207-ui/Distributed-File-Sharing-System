@@ -1,0 +1,23 @@
+# Ignore Java build artifacts
+*.class
+*.jar
+*.war
+
+# Ignore build and output directories
+out/
+
+# Ignore logs and runtime files
+Logs/
+*.log
+
+# Ignore local secrets/config files
+users.txt
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/editor files
+*.iml
+.vscode/
+.idea/
